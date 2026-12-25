@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "playthru",
-  "description": "Compare delayed pregame sportsbook prices, check bonus bet and profit boost values, and review your own alerts. Read-only. Paid PlayThru account, US adults 21+.",
+  "description": "Check your PlayThru subscription, saved alert settings and recent email activity. Read-only. Paid PlayThru account, US adults 21+.",
   "owner": {
     "name": "NSMBLIO LLC"
   },
@@ -9,7 +9,7 @@
     {
       "name": "playthru",
       "source": "./",
-      "description": "Compare delayed pregame sportsbook prices, check bonus bet and profit boost values, and review your own alerts. Read-only. Paid PlayThru account, US adults 21+.",
+      "description": "Check your PlayThru subscription, saved alert settings and recent email activity. Read-only. Paid PlayThru account, US adults 21+.",
       "category": "sports"
     }
   ]

@@ -4,9 +4,9 @@
 
 [![Listed on Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/?utm_source=badge&utm_medium=site&utm_campaign=badge)
 
-[PlayThru](https://playthru.io/) compares pregame sportsbook prices and sends email alerts. Connect your assistant to ask about your plan, compare prices across your books or look up your own recent alerts.
+[PlayThru](https://playthru.io/) sends pregame sportsbook alerts by email. Connect an assistant to check your own subscription, selected sports and books, alert settings and recent email activity.
 
-**US adults 21+ only. A paid PlayThru subscription is required.** Prices from [TheRundown](https://therundown.io/) are delayed by about a minute. PlayThru never places bets, holds funds or accesses sportsbook accounts.
+**US adults 21+ only. A paid PlayThru subscription is required.** The connection is read-only. It cannot access sportsbooks, place wagers, change settings or retrieve market data.
 
 ## Connect
 
@@ -50,14 +50,14 @@ Clients without OAuth can use a revocable personal key from **AI Connections** u
 
 | Question | Read-only tool |
 | --- | --- |
-| Which sports and books are in my plan? How many refreshes do I have left? | `get_account_status` |
-| How do pregame NBA prices compare across my books? | `compare_prices` |
-| What was the provider status of my last three alerts? | `get_alert_history` |
+| Which sports and books have I selected? | `get_account_status` |
+| Is my subscription active? Are my emails paused? | `get_account_status` |
+| How many of my last five alerts did the mail provider accept? | `get_alert_history` |
 
-Comparisons can use a refresh from your rolling 24-hour allowance. A matching capture less than 60 seconds old can be reused. Prices use American odds or exchange contract prices. Gaps and promotion values are percentages. The assistant provides no stake amounts. Alert history shows queue time and provider status, which cannot confirm inbox delivery.
+History includes only alert type, queue time and mail status. The default is 10 records, with a maximum of 25 from the past 30 days. Counts cover only the records returned. Mail acceptance does not confirm inbox delivery.
+
+Version 2 removes price comparisons and email headlines. Refresh the tool list if your client still shows the old tools.
 
 Disconnect or revoke a key in **AI Connections**. Removing a plugin leaves your PlayThru subscription and alert settings unchanged.
 
 [Setup and tool reference](https://playthru.io/learn/assistants/mcp-server-overview) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.playthru%2Fplaythru/versions/latest) · [Glama](https://glama.ai/mcp/connectors/io.playthru/playthru) · [Privacy](https://playthru.io/privacy) · [Terms](https://playthru.io/terms)
-
-Information only. Prices move, and each sportsbook sets its own rules and limits. 21+. Gambling problem? Call 1-800-GAMBLER.

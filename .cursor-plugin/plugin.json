@@ -1,8 +1,8 @@
 {
   "name": "playthru",
   "displayName": "PlayThru",
-  "version": "1.2.0",
-  "description": "Compare delayed pregame sportsbook prices, check bonus bet and profit boost values, and review your own alerts. Read-only. Paid PlayThru account, US adults 21+.",
+  "version": "2.0.0",
+  "description": "Check your PlayThru subscription, saved alert settings and recent email activity. Read-only. Paid PlayThru account, US adults 21+.",
   "author": {
     "name": "NSMBLIO LLC",
     "url": "https://playthru.io"
@@ -12,7 +12,7 @@
   "keywords": [
     "sports",
     "sportsbook",
-    "prices",
+    "notifications",
     "alerts",
     "mcp"
   ],
