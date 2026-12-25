@@ -1,5 +1,7 @@
 # PlayThru
 
+**Best MCP review pending as of December 24, 2026.** The directory requires this badge during review. [Check listing status](https://bestmcp.it/?search=playthru)
+
 [![Listed on Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/?utm_source=badge&utm_medium=site&utm_campaign=badge)
 
 [PlayThru](https://playthru.io/) compares pregame sportsbook prices and sends email alerts. Connect your assistant to ask about your plan, compare prices across your books or look up your own recent alerts.
