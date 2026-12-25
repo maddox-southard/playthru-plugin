@@ -1,5 +1,7 @@
 # PlayThru
 
+[![Listed on Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/?utm_source=badge&utm_medium=site&utm_campaign=badge)
+
 [PlayThru](https://playthru.io/) compares pregame sportsbook prices and sends email alerts. Connect your assistant to ask about your plan, compare prices across your books or look up your own recent alerts.
 
 **US adults 21+ only. A paid PlayThru subscription is required.** Prices from [TheRundown](https://therundown.io/) are delayed by about a minute. PlayThru never places bets, holds funds or accesses sportsbook accounts.
