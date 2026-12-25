@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "playthru",
+  "displayName": "PlayThru",
+  "version": "1.2.0",
+  "description": "Compare delayed pregame sportsbook prices, check bonus bet and profit boost values, and review your own alerts. Read-only. Paid PlayThru account, US adults 21+.",
+  "author": {
+    "name": "NSMBLIO LLC",
+    "url": "https://playthru.io"
+  },
+  "homepage": "https://playthru.io",
+  "repository": "https://github.com/maddox-southard/playthru-plugin",
+  "keywords": [
+    "sports",
+    "sportsbook",
+    "prices",
+    "alerts",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://playthru.io/learn/assistants/mcp-server-overview",
+  "supportUrl": "https://playthru.io/learn/assistants",
+  "privacyPolicyUrl": "https://playthru.io/privacy",
+  "termsOfServiceUrl": "https://playthru.io/terms"
+}

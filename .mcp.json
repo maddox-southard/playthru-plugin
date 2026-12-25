@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "playthru": {
+      "type": "http",
+      "url": "https://playthru.io/mcp"
+    }
+  }
+}

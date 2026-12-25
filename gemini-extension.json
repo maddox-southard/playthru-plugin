@@ -1,0 +1,10 @@
+{
+  "name": "playthru",
+  "version": "1.2.0",
+  "description": "Compare delayed pregame sportsbook prices, check bonus bet and profit boost values, and review your own alerts. Read-only. Paid PlayThru account, US adults 21+.",
+  "mcpServers": {
+    "playthru": {
+      "httpUrl": "https://playthru.io/mcp"
+    }
+  }
+}
